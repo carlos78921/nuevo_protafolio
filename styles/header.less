@@ -1,0 +1,26 @@
+@primary-color: #2563eb;
+@dark-color: #1f2937;
+header {
+  background: @dark-color;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+
+    li a {
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+
+      &:hover {
+        color: @primary-color;
+      }
+    }
+  }
+}
